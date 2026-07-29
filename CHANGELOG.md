@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-07-29
+
 ### Added
 
 - PHPUnit 11 test suite (`composer test`): 71 tests / 83 assertions covering
@@ -15,8 +17,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `LICENSE` file (MIT), matching the license already declared in
   `composer.json`.
 - Full documentation set: `README.md` (rewritten as a concise entry point),
-  `QUICKSTART.md`, `TUTORIAL.md`, `CHEATSHEET.md`, `EXAMPLES.md`, and
-  `CONTRIBUTION.md`, all cross-linked from the README.
+  `QUICKSTART.md`, `TUTORIAL.md`, `CHEATSHEET.md`, `EXAMPLES.md`,
+  `CONTRIBUTION.md`, and this `CHANGELOG.md`, all cross-linked from the
+  README.
 - Detailed PHPDoc on every class and public method in `src/`.
 - `phpunit.xml` configuration and `composer test` / `composer test:coverage`
   scripts.
@@ -40,5 +43,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `GraphQLField`, `GraphQLArgument`, `GraphQLVariable`, and
   `GraphQLException`.
 
-[Unreleased]: https://github.com/joetjen/php-graphql/compare/0.0.1...HEAD
+[Unreleased]: https://github.com/joetjen/php-graphql/compare/0.1.0...HEAD
+[0.1.0]: https://github.com/joetjen/php-graphql/compare/0.0.1...0.1.0
 [0.0.1]: https://github.com/joetjen/php-graphql/releases/tag/0.0.1
