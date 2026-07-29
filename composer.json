@@ -1,9 +1,10 @@
 {
   "name": "joetjen/graphql",
-  "description": "Query Builder for GraphQL",
+  "description": "A small, fluent query builder for hand-writing GraphQL query documents in PHP.",
   "keywords": [
     "graphql",
-    "query"
+    "query",
+    "query-builder"
   ],
   "type": "library",
   "homepage": "http://github.com/joetjen/php-graphql",
@@ -19,11 +20,26 @@
     "issues": "http://github.com/joetjen/php-graphql/issues"
   },
   "require": {
-    "php": ">=5.3"
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.0"
   },
   "autoload": {
     "psr-4": {
       "JOetjen\\GraphQL\\": "src/"
     }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "JOetjen\\GraphQL\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "test:coverage": "phpunit --coverage-text"
+  },
+  "config": {
+    "sort-packages": true
   }
 }
