@@ -9,6 +9,8 @@ Thanks for considering a contribution to `php-graphql`. This is a small library,
 - **Documentation fixes** — typos, unclear explanations, or missing examples in [README.md](README.md), [QUICKSTART.md](QUICKSTART.md), [TUTORIAL.md](TUTORIAL.md), [CHEATSHEET.md](CHEATSHEET.md), or [EXAMPLES.md](EXAMPLES.md) are all welcome as pull requests.
 - **Pull requests** — for anything beyond a trivial fix, please open an issue first to make sure the change is wanted before investing time in it.
 
+Notable changes should be added to the `[Unreleased]` section of [CHANGELOG.md](CHANGELOG.md), following the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format already used there.
+
 ## Development setup
 
 ```bash

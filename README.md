@@ -9,6 +9,7 @@ A small, fluent query builder for hand-writing [GraphQL](https://graphql.org/) q
 - [CHEATSHEET.md](CHEATSHEET.md) — terse, skimmable reference of every class and method
 - [EXAMPLES.md](EXAMPLES.md) — a gallery of self-contained, copy-pasteable recipes
 - [CONTRIBUTION.md](CONTRIBUTION.md) — how to set up the project, run the tests, and submit changes
+- [CHANGELOG.md](CHANGELOG.md) — a history of notable changes to the project
 - [LICENSE](LICENSE) — MIT license
 
 ## Requirements
