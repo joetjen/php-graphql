@@ -15,7 +15,7 @@ Instructions for AI agents working in this PHP codebase.
 
 - Tests must stay current with behavior: a change to what code does needs its tests updated in the same commit, not "later" — a passing suite that no longer exercises real current behavior is worse than a failing one.
 - Add tests for new behavior as you write it, not as a follow-up.
-- Put new tests in the file that matches what you're touching (see `CONTRIBUTION.md` for the current mapping: configuration, parsing, getters, output, run-integration, exceptions). Add a new test file only when a change doesn't fit any existing one.
+- Put new tests in the file that matches what you're touching (see `CONTRIBUTING.md` for the current mapping: configuration, parsing, getters, output, run-integration, exceptions). Add a new test file only when a change doesn't fit any existing one.
 - `AbstractCLIRunIntegrationTest` exercises `run()` as a real child PHP process via `RunsCliProcess`, because `run()` calls `exit()` on error and for `-h`/`-V`. Follow that pattern for any new behavior that also calls `exit()` — don't try to test it in-process.
 - Where inputs form a space bigger than a handful of examples usefully covers (parsers, encoders/decoders, merge/normalization logic, anything with an invariant that should hold for *all* inputs, not just the ones you thought of), prefer a property-based/fuzz-style test over enumerating more example cases by hand where practical. Use ordinary example-based tests for fixed, specific scenarios and regressions.
 - If you're not sure whether something is a "real" behavior or an accidental quirk, write a test that pins down the current behavior either way and say so in the test name/comment, rather than silently "fixing" it.

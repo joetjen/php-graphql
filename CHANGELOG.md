@@ -18,7 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `composer.json`.
 - Full documentation set: `README.md` (rewritten as a concise entry point),
   `QUICKSTART.md`, `TUTORIAL.md`, `CHEATSHEET.md`, `EXAMPLES.md`,
-  `CONTRIBUTION.md`, and this `CHANGELOG.md`, all cross-linked from the
+  `CONTRIBUTING.md`, and this `CHANGELOG.md`, all cross-linked from the
   README.
 - Detailed PHPDoc on every class and public method in `src/`.
 - `phpunit.xml` configuration and `composer test` / `composer test:coverage`

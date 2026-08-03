@@ -8,7 +8,7 @@ A small, fluent query builder for hand-writing [GraphQL](https://graphql.org/) q
 - [TUTORIAL.md](TUTORIAL.md) — a guided, step-by-step walkthrough of every concept in the library
 - [CHEATSHEET.md](CHEATSHEET.md) — terse, skimmable reference of every class and method
 - [EXAMPLES.md](EXAMPLES.md) — a gallery of self-contained, copy-pasteable recipes
-- [CONTRIBUTION.md](CONTRIBUTION.md) — how to set up the project, run the tests, and submit changes
+- [CONTRIBUTING.md](CONTRIBUTING.md) — how to set up the project, run the tests, and submit changes
 - [CHANGELOG.md](CHANGELOG.md) — a history of notable changes to the project
 - [LICENSE](LICENSE) — MIT license
 
@@ -61,7 +61,7 @@ composer install
 composer test
 ```
 
-See [CONTRIBUTION.md](CONTRIBUTION.md) for coding standards and how to submit changes.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for coding standards and how to submit changes.
 
 ## License
 
