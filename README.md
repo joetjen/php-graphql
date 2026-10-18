@@ -10,7 +10,7 @@ A small, fluent query builder for hand-writing [GraphQL](https://graphql.org/) q
 - [EXAMPLES.md](EXAMPLES.md) — a gallery of self-contained, copy-pasteable recipes
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how to set up the project, run the tests, and submit changes
 - [CHANGELOG.md](CHANGELOG.md) — a history of notable changes to the project
-- [LICENSE](LICENSE) — MIT license
+- [LICENSE](LICENSE) — Apache License 2.0
 
 ## Requirements
 
@@ -65,4 +65,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for coding standards and how to submit ch
 
 ## License
 
-Released under the [MIT license](LICENSE).
+Released under the [Apache License 2.0](LICENSE).
